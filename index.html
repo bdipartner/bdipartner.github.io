@@ -19,7 +19,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="id_ID">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"PT Big Dream Indonesia (BDI)","url":"https://bdipartner.id/","image":"https://bdipartner.id/aset/og.png","description":"Produksi busana muslim untuk brand: barang jadi, jasa jahit, dan kain. Sampel dulu, cek kualitas 4 tahap, kirim hingga 3 kali sepekan untuk produk repeat. PT Big Dream Indonesia, Surakarta.","telephone":"+62-851-1725-2086","email":"sales@bdipartner.id","address":{"@type":"PostalAddress","streetAddress":"Jl. Parang Canthel No. 12B, Purwosari, Laweyan","addressLocality":"Surakarta","postalCode":"57142","addressRegion":"Jawa Tengah","addressCountry":"ID"},"openingHours":"Mo-Sa 08:00-16:00","foundingDate":"2018","areaServed":"ID"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"LocalBusiness","name":"PT Big Dream Indonesia (BDI)","url":"https://bdipartner.id/","image":"https://bdipartner.id/aset/og.png","description":"Produksi busana muslim untuk brand: barang jadi, jasa jahit, dan kain. Sampel dulu, cek kualitas 4 tahap, kirim hingga 3 kali sepekan untuk produk repeat. PT Big Dream Indonesia, Surakarta.","telephone":"+62-851-1725-2086","email":"sales@bdipartner.id","address":{"@type":"PostalAddress","streetAddress":"Jl. Parang Canthel No. 12B, Purwosari, Laweyan","addressLocality":"Surakarta","postalCode":"57142","addressRegion":"Jawa Tengah","addressCountry":"ID"},"openingHours":["Mo-Fr 08:00-16:00","Sa 08:00-14:00"],"foundingDate":"2018","areaServed":"ID"}</script>
 <link rel="preload" as="image" href="aset/foto/gamis-rak.jpg">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -121,6 +121,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .railnav button:hover{background:var(--line)}
 
 /* daftar produk tanpa foto busana */
+.also{text-align:center;color:var(--fg-2);font-size:17px;margin-top:28px}
 .plist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-radius:var(--r);overflow:hidden;margin-top:48px}
 .plist div{background:var(--bg);padding:30px 28px;display:grid;gap:6px;align-content:start;min-width:0}
 .plist h3{font-size:21px}
@@ -304,7 +305,7 @@ footer{border-top:1px solid var(--line)}
 @media (max-width:820px){.pks{padding-block:56px}.pks-in{grid-template-columns:1fr;gap:36px}.doc{max-width:240px;padding:26px 22px 54px}}
 
 /* USP kirim 3x sepekan */
-.usp{padding-block:0;background:var(--bg)}
+.usp{padding-block:96px 0;background:var(--bg)}
 .usp-in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px;align-items:center;background:var(--ink);color:var(--on-ink);border-radius:var(--r);padding:44px 48px;margin-block:0 96px}
 .usp-in h2{font-size:clamp(26px,3.4vw,38px);line-height:1.12;color:var(--on-ink)}
 .usp-in .eyebrow{color:#C9A882}
@@ -343,7 +344,7 @@ footer{border-top:1px solid var(--line)}
         <a class="wa" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#ic-wa"/></svg>Chat WhatsApp sales</a>
         <a class="more" href="#perjanjian">Lihat contoh perjanjian</a>
       </div>
-      <p class="hint">Konsultasi gratis · Senin–Sabtu, 08.00–16.00 WIB</p>
+      <p class="hint">Konsultasi gratis · Senin–Jumat 08.00–16.00, Sabtu 08.00–14.00 WIB</p>
     </div>
   </div>
 </section>
@@ -366,10 +367,10 @@ footer{border-top:1px solid var(--line)}
         <h2>Setiap order diikat perjanjian kerja sama</h2>
         <p class="lead">Sebelum produksi, hak dan kewajiban kedua pihak kami tuangkan secara tertulis. Anda tahu persis apa yang Anda dapat.</p>
         <ul class="checks">
-          <li>Produksi dimulai setelah sampel Anda setujui</li>
+          <li>Harga, spesifikasi, dan jadwal kirim tercatat jelas</li>
           <li>Desain, harga, dan data brand Anda dirahasiakan</li>
           <li>Barang cacat produksi kami perbaiki atau ganti tanpa biaya</li>
-          <li>Jadwal kirim dan pemeriksaan mutu tercatat jelas</li>
+          <li>Potongan harga bila kiriman terlambat karena kami</li>
         </ul>
         <div class="actions"><a class="btn-doc" href="aset/contoh-perjanjian-bdi.pdf" target="_blank" rel="noopener">Lihat contoh perjanjian (PDF)</a><a class="more" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">Tanya isi perjanjian</a></div>
       </div>
@@ -385,26 +386,9 @@ footer{border-top:1px solid var(--line)}
   </div>
   <div class="wrap">
     <div class="tiles">
-      <article class="tile rise"><img src="aset/foto/kerudung-gantung.jpg" alt="Lima kerudung motif bunga digantung berjajar" width="1067" height="1090" loading="lazy"><div><h3>Barang jadi</h3><p>Kain, sampel, produksi, label, dan kemasan kami siapkan. Anda menerima barang siap jual.</p><a class="more" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">Tanya barang jadi</a></div></article>
+      <article class="tile rise"><img src="aset/foto/kerudung-gantung.jpg" alt="Lima kerudung motif bunga digantung berjajar" width="1067" height="1090" loading="lazy"><div><h3>Barang jadi</h3><p>Anda kirim desain, kami kirim barang siap jual berlabel brand Anda.</p><a class="more" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">Tanya barang jadi</a></div></article>
       <article class="tile rise"><img src="aset/foto/jarum.jpg" alt="Jarum mesin jahit dari dekat" width="1200" height="800" loading="lazy"><div><h3>Jasa jahit</h3><p>Sudah punya kain? Kirimkan ke kami. Kami atur potong, jahit, rapikan, dan kemas.</p><a class="more" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">Tanya jasa jahit</a></div></article>
-      <article class="tile rise"><img src="aset/foto/kain-lipat.jpg" alt="Kain polos aneka warna terlipat" width="960" height="702" loading="lazy"><div><h3>Kain</h3><p>Rayon, katun, ceruty, linen, Hokkaido, dan banyak lagi. Dipasok per rol, atau sekalian kami produksi.</p><a class="more" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">Tanya kain</a></div></article>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="wrap statement">
-    <img class="rise" src="aset/foto/potong.jpg" alt="Memotong kain gelap dengan gunting" width="1200" height="801" loading="lazy">
-    <div>
-      <p class="eyebrow">Sebelum produksi</p>
-      <h2>Sampel dulu, produksi setelah Anda setuju</h2>
-      <p class="sub">Anda pegang dan coba sampelnya lebih dulu. Ukuran, bahan, dan jahitan kami sesuaikan sampai cocok, baru kemudian diproduksi.</p>
-      <ul class="checks">
-        <li>Sampel sesuai model dan ukuran Anda</li>
-        <li>Revisi sampai Anda benar-benar setuju</li>
-        <li>Harga dan jadwal kirim disepakati tertulis</li>
-        <li>Label dan kemasan brand Anda sendiri</li>
-      </ul>
+      <article class="tile rise"><img src="aset/foto/kain-lipat.jpg" alt="Kain polos aneka warna terlipat" width="960" height="702" loading="lazy"><div><h3>Kain</h3><p>Rayon, katun, ceruty, linen, Hokkaido, dan banyak jenis lainnya untuk produksi brand.</p><a class="more" data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">Tanya kain</a></div></article>
     </div>
   </div>
 </section>
@@ -422,7 +406,7 @@ footer{border-top:1px solid var(--line)}
   <div class="wrap center">
     <p class="eyebrow">Kenapa BDI</p>
     <h2 class="title">Dari kain sampai kirim, kami yang mengurus</h2>
-    <p class="sub">Kain, sampel, produksi, dan pemeriksaan kualitas ada di satu tempat. Anda cukup berurusan dengan kami.</p>
+    <p class="sub">Perbedaan yang Anda rasakan sejak order pertama.</p>
   </div>
   <div class="wrap">
     <div class="cmp rise" role="table" aria-label="Perbandingan cara kerja">
@@ -433,7 +417,7 @@ footer{border-top:1px solid var(--line)}
       <div role="row"><b role="rowheader">Kualitas</b><span role="cell">Dicek di akhir</span><span role="cell" class="us">Dicek 4 tahap, dari bahan sampai kemasan</span></div>
       <div role="row"><b role="rowheader">Pengiriman</b><span role="cell">Satu kali kirim setelah semua selesai</span><span role="cell" class="us">Produk repeat: hingga 3 kali sepekan dalam satu PO</span></div>
       <div role="row"><b role="rowheader">Komunikasi</b><span role="cell">Harus menghubungi banyak pihak</span><span role="cell" class="us">Satu sales dari awal sampai kirim</span></div>
-      <div role="row"><b role="rowheader">Fokus</b><span role="cell">Semua jenis pakaian</span><span role="cell" class="us">Spesialis busana muslim sejak 2018</span></div>
+      <div role="row"><b role="rowheader">Fokus</b><span role="cell">Semua jenis pakaian</span><span role="cell" class="us">Khusus busana muslim</span></div>
     </div>
   </div>
 </section>
@@ -446,36 +430,29 @@ footer{border-top:1px solid var(--line)}
     <div class="cities" aria-label="Asal klien">
       <span>Solo</span><span>Yogyakarta</span><span>Bandung</span><span>Tasikmalaya</span><span>Bogor</span><span>Jakarta</span><span>Surabaya</span>
     </div>
-    <p class="note">Desain, pola, dan data penjualan Anda tidak akan kami tunjukkan ke brand lain, termasuk di situs ini.</p>
   </div>
 </section>
 
 <section id="produk">
   <div class="wrap center">
     <p class="eyebrow">Produk</p>
-    <h2 class="title">Spesialis busana muslim</h2>
+    <h2 class="title">Produk yang kami kerjakan</h2>
     <p class="sub">Dari harian sampai seragam.</p>
   </div>
     <div class="wrap">
     <div class="mosaic rise">
       <figure><img src="aset/foto/khimar-masjid.jpg" alt="Khimar mocca dan gamis putih, tampak belakang di serambi masjid" width="800" height="1000" loading="lazy"><figcaption>Khimar &amp; gamis</figcaption></figure>
       <figure><img src="aset/foto/koko.jpg" alt="Koko abu dengan lipit vertikal di bagian depan" width="940" height="1200" loading="lazy"><figcaption>Koko &amp; busana pria</figcaption></figure>
-      <figure><img src="aset/foto/mukena.jpg" alt="Mukena putih dengan renda halus" width="870" height="1035" loading="lazy"><figcaption>Mukena</figcaption></figure>
-      <figure class="wide"><img src="aset/foto/keluarga.jpg" alt="Setelan keluarga navy: kemeja anak, koko, dan gamis dengan khimar abu" width="920" height="800" loading="lazy"><figcaption>Anak &amp; seragam keluarga</figcaption></figure>
+      <figure><img src="aset/foto/mukena.jpg" alt="Mukena abu muda dengan kain yang melambai" width="870" height="1035" loading="lazy"><figcaption>Mukena</figcaption></figure>
+      <figure class="wide"><img src="aset/foto/keluarga.jpg" alt="Sarimbit navy: kemeja anak, koko, dan gamis dengan khimar abu" width="920" height="800" loading="lazy"><figcaption>Sarimbit</figcaption></figure>
       <figure class="wide"><img src="aset/foto/kerudung-simpul.jpg" alt="Pashmina motif bunga, close-up simpul" width="1067" height="1600" loading="lazy"><figcaption>Pashmina &amp; scarf</figcaption></figure>
     </div>
   </div>
 <div class="wrap">
-    <div class="plist rise">
-      <div><h3>Gamis &amp; gamis set</h3><p>Untuk harian sampai koleksi Lebaran.</p></div>
-      <div><h3>Khimar &amp; pashmina</h3><p>Khimar satu dan dua lapis, pashmina, dan bergo.</p></div>
-      <div><h3>Koko &amp; busana pria</h3><p>Koko dewasa dan anak, serta kemeja.</p></div>
-      <div><h3>Anak &amp; keluarga</h3><p>Baju anak dan baju kembaran keluarga.</p></div>
-      <div><h3>Seragam umrah</h3><p>Seragam jamaah dan rompi.</p></div>
-      <div><h3>Inner &amp; ciput</h3><p>Pelengkap koleksi hijab brand Anda.</p></div>
-    </div>
+    <p class="also rise">Kami juga mengerjakan gamis set, bergo, inner, ciput, dan seragam jamaah umrah.</p>
+
     <div class="fabric rise">
-      <div><p class="eyebrow">Pilihan kain</p><h3>Kain per rol, atau sekalian kami produksi</h3><p>Kami pasok per rol untuk kebutuhan produksi brand. Jenis yang belum ada di daftar bisa kami carikan sesuai koleksi Anda.</p></div>
+      <div><p class="eyebrow">Pilihan kain</p><h3>Beli kainnya saja, atau sekalian kami produksi</h3><p>Jenis yang belum ada di daftar bisa kami carikan sesuai koleksi Anda.</p></div>
       <div class="chips">
         <span>Rayon viscose</span><span>Rayon twill</span><span>Rayon spandex</span><span>Katun Madinah</span><span>Cotton Madina</span><span>Sabrina</span><span>Ceruty babydoll</span><span>Spandex balon</span><span>Hokkaido</span><span>Linen</span><span>Polo linen</span><span>Solight</span><span>Waffle knit</span><span>Drill</span><span>Corduroy</span><span>Taslan</span>
       </div>
@@ -483,47 +460,17 @@ footer{border-top:1px solid var(--line)}
   </div>
 </section>
 
-<section id="untuk" class="alt">
-  <div class="wrap center">
-    <p class="eyebrow">Untuk siapa</p>
-    <h2 class="title">Siapa yang kami layani</h2>
-  </div>
-  <div class="wrap">
-    <div class="who">
-      <div class="rise"><h3>Brand online yang baru mulai</h3><p>Sudah punya desain tapi belum punya tempat produksi. Kami dampingi dari sampel pertama.</p></div>
-      <div class="rise"><h3>Brand yang sedang tumbuh</h3><p>Perlu restok cepat di marketplace. Produk repeat bisa dikirim hingga 3 kali sepekan dalam satu PO.</p></div>
-      <div class="rise"><h3>Butik &amp; reseller</h3><p>Ingin punya koleksi berlabel sendiri tanpa mengurus produksi.</p></div>
-      <div class="rise"><h3>Biro umrah &amp; instansi</h3><p>Seragam jamaah dan seragam kerja dengan ukuran yang konsisten.</p></div>
-    </div>
-  </div>
-</section>
-
-<section id="cara">
+<section id="cara" class="alt">
   <div class="wrap center">
     <p class="eyebrow">Cara kerja</p>
     <h2 class="title">Alur kerja sama</h2>
-    <p class="sub">Satu sales mendampingi Anda dari konsultasi sampai barang diterima.</p>
+    <p class="sub">Empat langkah dari konsultasi sampai barang tiba.</p>
   </div>
   <div class="wrap feat">
     <div class="row rise"><div class="pic"><img src="aset/foto/qc.jpg" alt="Pita ukur jahit di atas meja putih" width="1400" height="933" loading="lazy"></div><div><p class="n">Langkah 1</p><h3>Konsultasi</h3><p>Ceritakan model, jumlah, dan kapan barang dibutuhkan. Kami bantu memilih bahan dan cara produksi yang sesuai.</p></div></div>
-    <div class="row rise"><div class="pic"><img src="aset/foto/setrika.jpg" alt="Setrika di atas kain, hitam putih" width="1300" height="1000" loading="lazy"></div><div><p class="n">Langkah 2</p><h3>Sampel</h3><p>Tim R&amp;D kami membuat sampel sesuai model dan ukuran Anda, lalu merevisinya sampai cocok.</p></div></div>
-    <div class="row rise"><div class="pic"><img src="aset/foto/jahit-dekat.jpg" alt="Jarum mesin jahit di atas kain hitam" width="900" height="601" loading="lazy"></div><div><p class="n">Langkah 3</p><h3>Penawaran dan produksi</h3><p>Harga, jadwal kirim, dan perjanjian kerja sama disepakati tertulis. Setelah itu produksi berjalan dengan pantauan kami di setiap tahap.</p></div></div>
+    <div class="row rise"><div class="pic"><img src="aset/foto/setrika.jpg" alt="Setrika di atas kain, hitam putih" width="1300" height="1000" loading="lazy"></div><div><p class="n">Langkah 2</p><h3>Sampel</h3><p>Tim R&amp;D kami membuat sampel sesuai model dan ukuran Anda, lalu merevisinya sampai cocok. Produksi baru dimulai setelah Anda setuju.</p></div></div>
+    <div class="row rise"><div class="pic"><img src="aset/foto/jahit-dekat.jpg" alt="Jarum mesin jahit di atas kain hitam" width="900" height="601" loading="lazy"></div><div><p class="n">Langkah 3</p><h3>Penawaran dan produksi</h3><p>Harga, jadwal kirim, dan perjanjian kerja sama disepakati tertulis. Selama produksi, mutu dicek empat kali: bahan sebelum dipotong, potongan, jahitan, dan hasil akhir sebelum dikemas.</p></div></div>
     <div class="row rise"><div class="pic"><img src="aset/foto/kirim.jpg" alt="Kardus siap kirim" width="1200" height="1800" loading="lazy" style="aspect-ratio:3/2"></div><div><p class="n">Langkah 4</p><h3>Pengiriman</h3><p>Barang dikemas rapi dan dikirim sesuai jadwal yang disepakati ke gudang Anda di seluruh Indonesia.</p></div></div>
-  </div>
-</section>
-
-<section id="kualitas" class="alt">
-  <div class="wrap center">
-    <p class="eyebrow">Kualitas</p>
-    <h2 class="title">Dicek empat kali sebelum sampai ke Anda</h2>
-  </div>
-  <div class="wrap">
-    <div class="qc">
-      <div class="rise"><b>1</b><h3>Bahan</h3><p>Warna, tekstur, dan cacat kain dicek sebelum dipotong.</p></div>
-      <div class="rise"><b>2</b><h3>Potongan</h3><p>Ukuran pola dicocokkan dengan sampel yang disetujui.</p></div>
-      <div class="rise"><b>3</b><h3>Jahitan</h3><p>Kerapian jahitan dan ukuran dicek langsung di tempat produksi.</p></div>
-      <div class="rise"><b>4</b><h3>Akhir</h3><p>Setrika, label, dan kemasan dicek sebelum dikirim.</p></div>
-    </div>
   </div>
 </section>
 
@@ -532,10 +479,8 @@ footer{border-top:1px solid var(--line)}
   <div class="wrap">
     <div class="faq">
       <details><summary>Berapa jumlah minimal order?</summary><p>Tergantung model dan bahan. Tanyakan langsung ke sales kami, kami bantu carikan yang paling pas.</p></details>
-      <details><summary>Apakah sampel dibuat dulu?</summary><p>Ya. Produksi dimulai setelah sampel Anda setujui.</p></details>
-      <details><summary>Bisa pakai label brand sendiri?</summary><p>Bisa. Kirim label dan kemasan Anda, atau kami bantu siapkan.</p></details>
       <details><summary>Bisa kirim ke luar kota?</summary><p>Bisa, ke seluruh Indonesia.</p></details>
-      <details><summary>Apakah ada perjanjian kerja sama?</summary><p>Ada. Setiap kerja sama diikat perjanjian tertulis: produksi dimulai setelah sampel Anda setujui, desain dan data brand Anda kami rahasiakan, kualitas dicek di setiap tahap, dan barang cacat produksi kami perbaiki atau ganti. <a href="aset/contoh-perjanjian-bdi.pdf" target="_blank" rel="noopener">Lihat contoh perjanjian (PDF) ›</a></p></details>
+      <details><summary>Bagaimana sistem pembayarannya?</summary><p>Uang muka dibayar sebelum produksi, pelunasan sebelum barang dikirim. Untuk PO dengan beberapa jadwal kirim, pembayaran dilakukan per kiriman. Rinciannya ada di <a href="aset/contoh-perjanjian-bdi.pdf" target="_blank" rel="noopener">contoh perjanjian (PDF)</a>.</p></details>
     </div>
   </div>
 </section>
@@ -556,7 +501,7 @@ footer{border-top:1px solid var(--line)}
   <div class="wrap">
     <div><b>PT Big Dream Indonesia</b><span>Produksi busana muslim untuk brand sejak 2018</span></div>
     <div><b>Alamat</b><span>Jl. Parang Canthel No. 12B, Purwosari, Laweyan, Surakarta 57142</span></div>
-    <div><b>Hubungi</b><a data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">WhatsApp +62 851-1725-2086</a><a href="mailto:sales@bdipartner.id">sales@bdipartner.id</a><span>Senin–Sabtu, 08.00–16.00</span></div>
+    <div><b>Hubungi</b><a data-wa href="https://wa.me/6285117252086" target="_blank" rel="noopener">WhatsApp +62 851-1725-2086</a><a href="mailto:sales@bdipartner.id">sales@bdipartner.id</a><span>Senin–Jumat, 08.00–16.00<br>Sabtu, 08.00–14.00</span></div>
     <div class="copy"><span>© <span id="yr">2026</span> PT Big Dream Indonesia</span><span>Foto produk: koleksi sendiri · sebagian foto bahan &amp; alat: Unsplash</span></div>
   </div>
 </footer>
